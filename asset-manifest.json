@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/etsy-listing/static/css/main.bc310f29.css",
+    "main.js": "/etsy-listing/static/js/main.03d1c1a0.js",
+    "static/js/453.856c076c.chunk.js": "/etsy-listing/static/js/453.856c076c.chunk.js",
+    "index.html": "/etsy-listing/index.html",
+    "main.bc310f29.css.map": "/etsy-listing/static/css/main.bc310f29.css.map",
+    "main.03d1c1a0.js.map": "/etsy-listing/static/js/main.03d1c1a0.js.map",
+    "453.856c076c.chunk.js.map": "/etsy-listing/static/js/453.856c076c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bc310f29.css",
+    "static/js/main.03d1c1a0.js"
+  ]
+}
